@@ -1,0 +1,857 @@
+{
+  "comment": "Catalog for the library and the section pages. See README.md for each field. Do not put personal email addresses in this file. Order does not matter; the site sorts by date.",
+  "documents": [
+    {
+      "id": "onboarding-rev2",
+      "title": "2024-07 D7 AuxAir Application and Onboarding Package",
+      "categories": [
+        "new-to-auxair"
+      ],
+      "url": "https://drive.google.com/file/d/1B-TifUk9ABda7VOqhbG8qvcZx7I67rYd/view?usp=drive_link",
+      "version": "REV 2",
+      "date": "2024-07",
+      "type": "PDF",
+      "featured": false,
+      "flags": [],
+      "note": "Drive file title: 2024-07 D7 AuxAir Onboarding Package REV 2.pdf.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "onboarding-rev1",
+      "title": "D7 AuxAir Onboarding Process Rev 1 8JAN24",
+      "categories": [
+        "new-to-auxair",
+        "help"
+      ],
+      "url": "https://drive.google.com/file/d/1VlwUt07wmGs5tgJ1xnsaXOBPj9n5-5x4/view?usp=drive_link",
+      "version": "REV 1",
+      "date": "2024-01-08",
+      "type": "PDF",
+      "featured": false,
+      "flags": [
+        "needs-update"
+      ],
+      "note": "Older file (Drive title: 2024-01 D7 AuxAir Onboarding Package REV 1.pdf). The July 2024 package is REV 2. Confirm which file new applicants should use.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "id-card",
+      "title": "D7 Auxiliary ID Card Request Procedures",
+      "categories": [
+        "new-to-auxair",
+        "help"
+      ],
+      "url": "https://uscga-district-7.org/pdf/hr/ID-Card-How-to.pdf",
+      "version": "",
+      "date": "",
+      "type": "PDF",
+      "featured": false,
+      "flags": [],
+      "note": "File name on the previous site: ID-Card-How-to.pdf (uscga-district-7.org). Confirm this is still the procedure to publish.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "omnibus",
+      "title": "2024-02 D7 Omnibus Training Revision Announcement",
+      "categories": [
+        "training"
+      ],
+      "url": "https://drive.google.com/file/d/1g_n6sDN8u9rCGDQNuT6rYtlw5sjI84_6/view?usp=drive_link",
+      "version": "",
+      "date": "2024-02",
+      "type": "PDF",
+      "featured": false,
+      "flags": [],
+      "note": "",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "observer-protocol",
+      "title": "2024-02 D7 Air Observer Flight Training Protocol v1.1",
+      "categories": [
+        "training"
+      ],
+      "url": "https://drive.google.com/file/d/1XAbzvYrRfAKQTSXHo3ArQgUouNBU8vON/view?usp=drive_link",
+      "version": "v1.1",
+      "date": "2024-02",
+      "type": "PDF",
+      "featured": false,
+      "flags": [],
+      "note": "",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "training-handbook",
+      "title": "Auxiliary Aviation Training Handbook",
+      "categories": [
+        "training"
+      ],
+      "url": "https://wow.uscgaux.info/content.php?unit=R-DEPT&category=air-documents",
+      "version": "",
+      "date": "",
+      "type": "Web page",
+      "featured": false,
+      "flags": [
+        "generic-wow"
+      ],
+      "note": "On the previous site this label opened the shared WOW air-documents category page, the same page as the other rows badged Category page, not a separate file.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "observer-syllabus",
+      "title": "Air Observer Qualification Syllabus",
+      "categories": [
+        "training"
+      ],
+      "url": "https://wow.uscgaux.info/content.php?unit=R-DEPT&category=air-documents",
+      "version": "",
+      "date": "",
+      "type": "Web page",
+      "featured": false,
+      "flags": [
+        "generic-wow"
+      ],
+      "note": "On the previous site this label opened the shared WOW air-documents category page, the same page as the other rows badged Category page, not a separate file.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "observer-checklist",
+      "title": "D7 Air Observer Check List (w/Instructor Signature)",
+      "categories": [
+        "training"
+      ],
+      "url": "https://drive.google.com/file/d/1CD79SK9bvlLypf3hqahY0FC3mwWT-uAq/view?usp=drive_link",
+      "version": "",
+      "date": "2024-02",
+      "type": "PDF",
+      "featured": false,
+      "flags": [],
+      "note": "Drive file title: 2024-02 Air Observer Check List (D7).pdf.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "aircrew-syllabus",
+      "title": "Air Crew Qualification Syllabus",
+      "categories": [
+        "training"
+      ],
+      "url": "https://wow.uscgaux.info/content.php?unit=R-DEPT&category=air-documents",
+      "version": "",
+      "date": "",
+      "type": "Web page",
+      "featured": false,
+      "flags": [
+        "generic-wow"
+      ],
+      "note": "On the previous site this label opened the shared WOW air-documents category page, the same page as the other rows badged Category page, not a separate file.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "pilot-syllabus",
+      "title": "Pilot Qualification Syllabus",
+      "categories": [
+        "training"
+      ],
+      "url": "https://wow.uscgaux.info/content.php?unit=R-DEPT&category=air-documents",
+      "version": "",
+      "date": "",
+      "type": "Web page",
+      "featured": false,
+      "flags": [
+        "generic-wow"
+      ],
+      "note": "On the previous site this label opened the shared WOW air-documents category page, the same page as the other rows badged Category page, not a separate file.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "instructor-syllabus",
+      "title": "Instructor Pilot/Flight Examiner Syllabus",
+      "categories": [
+        "training"
+      ],
+      "url": "https://wow.uscgaux.info/content.php?unit=R-DEPT&category=air-documents",
+      "version": "",
+      "date": "",
+      "type": "Web page",
+      "featured": false,
+      "flags": [
+        "generic-wow"
+      ],
+      "note": "On the previous site this label opened the shared WOW air-documents category page, the same page as the other rows badged Category page, not a separate file.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "c-schools",
+      "title": "C-Schools for Auxiliary Aviators",
+      "categories": [
+        "training"
+      ],
+      "url": "https://wow.uscgaux.info/content.php?unit=R-DEPT&category=qav-schools",
+      "version": "",
+      "date": "",
+      "type": "Web page",
+      "featured": false,
+      "flags": [],
+      "note": "WOW category page whose title is C-Schools for Auxiliary Aviators. This is not the generic air-documents page.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "av-07-01",
+      "title": "AV-07-01 Inter-District Qualification",
+      "categories": [
+        "training"
+      ],
+      "url": "https://drive.google.com/file/d/1byYRU2z1QFO6Tl60tf3A0ji8lkG1CKIp/view?usp=sharing",
+      "version": "AV-07-01",
+      "date": "",
+      "type": "PDF",
+      "featured": false,
+      "flags": [],
+      "note": "",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "auxlearning",
+      "title": "Blood-Borne Pathogen Awareness 2.0",
+      "categories": [
+        "training",
+        "help"
+      ],
+      "url": "https://auxlearning.uscg.mil/",
+      "version": "",
+      "date": "",
+      "type": "Web page",
+      "featured": false,
+      "flags": [
+        "needs-update"
+      ],
+      "note": "The previous FAQ linked this host (the href was an Outlook safelink; the visible address was auxlearning.uscg.mil). The steps named course 100293 and said no cancellation notice had been received. Confirm whether the course is still required.",
+      "embed": "",
+      "legacyUrl": "https://shared.outlook.inky.com/link?domain=auxlearning.uscg.mil&t=h.eJxVjkEOgyAURK9iWDfAF0Rx5VV-ASkpKEFMmjS9e6W7budN3sybnCWSuSOPWvMxM4bnKzosW9g8PQ_jaQqRkVtHnq21uboXv1apQMmpZxnTkq_IxUjNnpjSdp36uxYIgwMDkzQcuQAJZrXCCAZq1GJQnAuq-6Z1TXuNYijU8nHxCcPP1aBt8C-p7Sx8vllrNiQ.MEYCIQCxaLWPmBdGbQ2RawuHfRr9UJ8OSSaCWUgIuBfdw8QUVQIhAMbQ9nRIr6N3KnOpLxKbx7Jmek9o5HT4kkNUetcn2UC8"
+    },
+    {
+      "id": "ansc-7042a",
+      "title": "2025-05 Revision to ANSC-7042A Flight Crew Medical Screening Form",
+      "categories": [
+        "forms"
+      ],
+      "url": "https://forms.cgaux.org/forms1.php",
+      "version": "",
+      "date": "2025-05",
+      "type": "Web page",
+      "featured": true,
+      "flags": [],
+      "note": "Opens the USCGAUX PDF forms index (page title: PDF Forms for Auxiliary Staff). The previous FAQ also pointed here for the STTR, ANSC 7059.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "pilot-currency",
+      "title": "2024-02 Pilot Currency Requirements - Flight Hours v1.2",
+      "categories": [
+        "forms"
+      ],
+      "url": "https://drive.google.com/file/d/1xh2A55kfuA_V0VUFr_VRRcXYgs3vgXfG/view?usp=drive_link",
+      "version": "v1.2",
+      "date": "2024-02",
+      "type": "PDF",
+      "featured": false,
+      "flags": [],
+      "note": "",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "mission-form",
+      "title": "USCG Misson Form N2.4MP 22SEP2026",
+      "categories": [
+        "forms"
+      ],
+      "url": "https://drive.google.com/file/d/1Bb_T6TT_xUBmS2D9csTbeL4FW7IywAYn/view?usp=drive_link",
+      "version": "N2.4MP",
+      "date": "2026-09-22",
+      "type": "PDF",
+      "featured": true,
+      "flags": [],
+      "note": "The published file name spells Mission as Misson. The title is unchanged from the previous site.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "currency-reports",
+      "title": "Currency Maintenance Reports for Auxiliary Aviators",
+      "categories": [
+        "forms"
+      ],
+      "url": "https://wow.uscgaux.info/content.php?unit=R-DEPT&category=air-currency-maintenance",
+      "version": "",
+      "date": "",
+      "type": "Web page",
+      "featured": false,
+      "flags": [],
+      "note": "WOW page titled Air Currency Maintenance. This is not the generic air-documents page.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "auxdata",
+      "title": "AuxDATA II for Aviation Patrols (pdf)",
+      "categories": [
+        "forms"
+      ],
+      "url": "https://wow.uscgaux.info/content.php?unit=R-DEPT&category=air-documents",
+      "version": "",
+      "date": "",
+      "type": "Web page",
+      "featured": false,
+      "flags": [
+        "generic-wow"
+      ],
+      "note": "On the previous site this label opened the shared WOW air-documents category page, the same page as the other rows badged Category page, not a separate file.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "form-3770",
+      "title": "3770.1A - D7 Procedures for Processing Aviation Forms and Documents 30NOV20",
+      "categories": [
+        "forms"
+      ],
+      "url": "https://drive.google.com/file/d/1BWWF_umgcP1r9qlWmWtJRVvD5wKfXoZI/view?usp=sharing",
+      "version": "3770.1A",
+      "date": "2020-11-30",
+      "type": "PDF",
+      "featured": false,
+      "flags": [],
+      "note": "",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "patrol-video",
+      "title": "Creating Air Station Patrol Lists in AuxData",
+      "categories": [
+        "forms",
+        "help"
+      ],
+      "url": "https://drive.google.com/file/d/1S4I4i83wE8uyQCWG_NQ_1HZ7_HLqh3g9/view?usp=drive_link",
+      "version": "",
+      "date": "",
+      "type": "Video",
+      "featured": false,
+      "flags": [],
+      "note": "Drive file: Creating Air Station Patrol Lists in AuxData.mp4. The previous FAQ said the Auxiliary Aviation Coordinator for Air Station Miami demonstrates the list.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "currency-form",
+      "title": "Competency Currency upload form",
+      "categories": [
+        "forms"
+      ],
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeZwUBA4uvhC2fGoDd83qeBinf0Y8XUw-8qHviYpstBgM_hIA/viewform",
+      "version": "",
+      "date": "",
+      "type": "Form",
+      "featured": false,
+      "flags": [
+        "sign-in"
+      ],
+      "note": "An anonymous request received HTTP 401 on 9 Dec 2026. The previous site said a Google account is required, not necessarily a gmail address.",
+      "embed": "https://docs.google.com/forms/d/e/1FAIpQLSeZwUBA4uvhC2fGoDd83qeBinf0Y8XUw-8qHviYpstBgM_hIA/viewform?embedded=true",
+      "legacyUrl": ""
+    },
+    {
+      "id": "google-signup",
+      "title": "Create a Google account (link from the previous currency note)",
+      "categories": [
+        "forms"
+      ],
+      "url": "https://accounts.google.com/signup/v2/webcreateaccount?service=wise&continue=https%3A%2F%2Fdocs.google.com%2Fforms%2Fd%2Fe%2F1FAIpQLSeZwUBA4uvhC2fGoDd83qeBinf0Y8XUw-8qHviYpstBgM_hIA%2Fviewform&ltmpl=forms&dsh=S1829548057%3A1606353980230676&gmb=exp&biz=false&flowName=GlifWebSignIn&flowEntry=SignUp",
+      "version": "",
+      "date": "",
+      "type": "Web page",
+      "featured": false,
+      "flags": [
+        "fragile"
+      ],
+      "note": "This is the create-account URL from the previous currency note. When rechecked it redirected to a Google error page. Kept so the link is not dropped.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "comms-handbook",
+      "title": "2024-04 D7 Communications Handbook-V1.8.1",
+      "categories": [
+        "operations"
+      ],
+      "url": "https://drive.google.com/file/d/1Jb1BTBsna0X7RjRcJLxqEI_9pxOL7Pmj/view?usp=drive_link",
+      "version": "V1.8.1",
+      "date": "2024-04",
+      "type": "PDF",
+      "featured": false,
+      "flags": [],
+      "note": "",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "comms-qrg",
+      "title": "2024-04 D7 Communications QRG-V1.5",
+      "categories": [
+        "operations"
+      ],
+      "url": "https://drive.google.com/file/d/1razhfqlcyS6Hxh0RMZzCkp9w6roJhD0q/view?usp=drive_link",
+      "version": "V1.5",
+      "date": "2024-04",
+      "type": "PDF",
+      "featured": false,
+      "flags": [],
+      "note": "",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "sedaao-1",
+      "title": "SEDAAO Vol.I eFltBinder-V4.2 24SEP2026",
+      "categories": [
+        "operations"
+      ],
+      "url": "https://drive.google.com/file/d/1a7yCkGnAq82_PNzz8TJTTrE1Q705uSh6/view?usp=drive_link",
+      "version": "v4.2",
+      "date": "2026-09-24",
+      "type": "PDF",
+      "featured": true,
+      "flags": [],
+      "note": "Full-size file. The 5x8 booklet of Vol. I, and Vol. II LP3 v2.9(2) full-size and 5x8, use the same 24 Sep 2026 date and are listed separately.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "sedaao-1-book",
+      "title": "SEDAAO Vol.I eFltBinder-V4.2 24SEP2026-5X8Booklet",
+      "categories": [
+        "operations"
+      ],
+      "url": "https://drive.google.com/file/d/1WE_F8vsoLMeOKngM2ly-IFnxLEQTPHhX/view?usp=drive_link",
+      "version": "v4.2",
+      "date": "2026-09-24",
+      "type": "PDF",
+      "featured": false,
+      "flags": [],
+      "note": "5x8 booklet of SEDAAO Vol. I.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "sedaao-2",
+      "title": "SEDAAO Vol.II LP3-V2.9(2) 24SEP2026",
+      "categories": [
+        "operations"
+      ],
+      "url": "https://drive.google.com/file/d/1ygw-XbC35ivH40DSwOD1QilOoBXDRTTO/view?usp=drive_link",
+      "version": "v2.9(2)",
+      "date": "2026-09-24",
+      "type": "PDF",
+      "featured": false,
+      "flags": [],
+      "note": "",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "sedaao-2-book",
+      "title": "SEDAAO Vol.II LP3-V2.9(2) 24SEP2026-5X8Booklet",
+      "categories": [
+        "operations"
+      ],
+      "url": "https://drive.google.com/file/d/1ZVttc0w6DSlKrFuTf-DPA8q24qJFnDYE/view?usp=drive_link",
+      "version": "v2.9(2)",
+      "date": "2026-09-24",
+      "type": "PDF",
+      "featured": false,
+      "flags": [],
+      "note": "5x8 booklet of SEDAAO Vol. II.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "process-guide",
+      "title": "Auxiliary Air Operations Process Guide",
+      "categories": [
+        "operations"
+      ],
+      "url": "https://wow.uscgaux.info/content.php?unit=R-DEPT&category=air-documents",
+      "version": "",
+      "date": "",
+      "type": "Web page",
+      "featured": false,
+      "flags": [
+        "generic-wow"
+      ],
+      "note": "On the previous site this label opened the shared WOW air-documents category page, the same page as the other rows badged Category page, not a separate file.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "mishap",
+      "title": "2023-01 D7 AUXAIR Mishap Plan",
+      "categories": [
+        "operations"
+      ],
+      "url": "https://drive.google.com/file/d/1u6UgBqqP-hRFHc0e8UgleCGpU0PnCsHC/view?usp=drive_link",
+      "version": "",
+      "date": "2023-01",
+      "type": "PDF",
+      "featured": false,
+      "flags": [],
+      "note": "",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "aop-3710",
+      "title": "3710.1I - Air Operations Manual 29MAR21",
+      "categories": [
+        "operations"
+      ],
+      "url": "https://drive.google.com/file/d/1oy8JG9PAYcPKWlOt3rTrxqUr2W1sePS1/view?usp=sharing",
+      "version": "3710.1I",
+      "date": "2021-03-29",
+      "type": "PDF",
+      "featured": false,
+      "flags": [],
+      "note": "",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "passenger",
+      "title": "AuxAir Passenger Transport",
+      "categories": [
+        "operations"
+      ],
+      "url": "https://wow.uscgaux.info/content.php?unit=R-DEPT&category=air-documents",
+      "version": "",
+      "date": "",
+      "type": "Web page",
+      "featured": false,
+      "flags": [
+        "generic-wow"
+      ],
+      "note": "On the previous site this label opened the shared WOW air-documents category page, the same page as the other rows badged Category page, not a separate file.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "survival",
+      "title": "AuxAir Aviation Survival Gear",
+      "categories": [
+        "operations"
+      ],
+      "url": "https://wow.uscgaux.info/content.php?unit=R-DEPT&category=air-documents",
+      "version": "",
+      "date": "",
+      "type": "Web page",
+      "featured": false,
+      "flags": [
+        "generic-wow"
+      ],
+      "note": "On the previous site this label opened the shared WOW air-documents category page, the same page as the other rows badged Category page, not a separate file.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "aor-map",
+      "title": "D7 AOR Boundary Map",
+      "categories": [
+        "operations"
+      ],
+      "url": "https://documentcloud.adobe.com/gsuiteintegration/index.html?state=%7B%22ids%22%3A%5B%221lplWoNiSUy6YWxQChX9TqfB-TQ-KZ5lC%22%5D%2C%22action%22%3A%22open%22%2C%22userId%22%3A%22106229216706122703358%22%2C%22resourceKeys%22%3A%7B%7D%7D",
+      "version": "",
+      "date": "",
+      "type": "Web page",
+      "featured": false,
+      "flags": [
+        "fragile"
+      ],
+      "note": "Opens Adobe Acrobat for Google Drive and includes an account id in the URL. Flagged as fragile in the site review.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "efj-ppt",
+      "title": "EF-Johnson Radio Operations Presentation - PowerPoint",
+      "categories": [
+        "operations"
+      ],
+      "url": "https://drive.google.com/file/d/1cMkYCBoB3mdv8PtXUBNbS3vfVu83gKYi/view?usp=sharing",
+      "version": "",
+      "date": "",
+      "type": "PDF",
+      "featured": false,
+      "flags": [],
+      "note": "On the previous FAQ this file was listed under ID card procedures. It is a radio-operations presentation, so it is filed here.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "efj-zoom",
+      "title": "EF-Johnson Radio Operations Presentation - ZOOM",
+      "categories": [
+        "operations"
+      ],
+      "url": "https://drive.google.com/file/d/1Q039a-d20DAG2GjBHn4BLU-JbOjujPY7/view?usp=drive_link",
+      "version": "",
+      "date": "",
+      "type": "Video",
+      "featured": false,
+      "flags": [],
+      "note": "Zoom recording. On the previous FAQ this file was listed under ID card procedures.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "fy2026-calendar",
+      "title": "FISCAL YEAR 2026 NATIONAL AUXILIARY C-SCHOOL CALENDAR",
+      "categories": [
+        "events"
+      ],
+      "url": "https://wow.uscgaux.info/content.php?unit=aux00",
+      "version": "",
+      "date": "",
+      "type": "Web page",
+      "featured": false,
+      "flags": [
+        "needs-update"
+      ],
+      "note": "FY2026 ended 30 Sep 2026. Kept until a current calendar is supplied. The WOW page title is Welcome to the Auxiliary C-Schools Web Site.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "dtrain-2025",
+      "title": "2025 AuxAir D-Train Agenda and Presentations",
+      "categories": [
+        "events"
+      ],
+      "url": "https://docs.google.com/folderview?id=17N2zm5sEonLpXvfWYn4uBVYzGvdJedS7",
+      "version": "",
+      "date": "2025",
+      "type": "Folder",
+      "featured": true,
+      "flags": [],
+      "note": "Public Drive folder embedded on the previous events page. The home page also linked a separate 2026 folder that requires sign-in.",
+      "embed": "https://drive.google.com/embeddedfolderview?id=17N2zm5sEonLpXvfWYn4uBVYzGvdJedS7#grid",
+      "legacyUrl": ""
+    },
+    {
+      "id": "dtrain-2026",
+      "title": "2026 AuxAir D-Train Agenda and Presentations",
+      "categories": [
+        "events"
+      ],
+      "url": "https://drive.google.com/drive/folders/1d2ySfCymcDNUcZiSXDvvnZvgBtXb8vg7",
+      "version": "",
+      "date": "2026",
+      "type": "Folder",
+      "featured": false,
+      "flags": [
+        "needs-update",
+        "sign-in"
+      ],
+      "note": "The previous home page called this folder 2026. The events page was titled 2025 and uses a different folder. Anonymous visitors are sent to a Google sign-in. Confirm sharing and which year is current.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "notice-2023-dso",
+      "title": "DEC 2023 - Message from the DSO-AV",
+      "categories": [
+        "events"
+      ],
+      "url": "https://drive.google.com/file/d/1AjitoE2bZ3xGs1wG8P72GOPWoCwXVYqa/view?usp=drive_link",
+      "version": "",
+      "date": "2023-12",
+      "type": "PDF",
+      "featured": false,
+      "flags": [
+        "needs-update"
+      ],
+      "note": "Dated December 2023. Kept as an archive. Confirm whether it should stay published.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "notice-2023-comms",
+      "title": "DEC 2023 - Call for Materials- Operational Communications",
+      "categories": [
+        "events"
+      ],
+      "url": "https://drive.google.com/file/d/1YJ35m8BNgwlBZofl3xgONnedRRWNGGl_/view?usp=drive_link",
+      "version": "",
+      "date": "2023-12",
+      "type": "PDF",
+      "featured": false,
+      "flags": [
+        "needs-update"
+      ],
+      "note": "Dated December 2023. Kept as an archive. Confirm whether it should stay published.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "strategic-plan",
+      "title": "2025-2026 D7 Strategic Plan",
+      "categories": [
+        "policy"
+      ],
+      "url": "https://drive.google.com/file/d/1X4ag1iMMa0J2pcuE_gdZ5yLVrTsmCkDc/view?usp=drive_link",
+      "version": "2025-2026",
+      "date": "2025-02",
+      "type": "PDF",
+      "featured": false,
+      "flags": [
+        "needs-update"
+      ],
+      "note": "Drive file title starts 2025-02 and the plan is named 2025-2026. Confirm whether it is still current.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "auxman",
+      "title": "16790.1G AUXILIARY MANUAL",
+      "categories": [
+        "policy"
+      ],
+      "url": "https://www.uscg.mil/Portals/0/OurOrganization/auxiliary/publications/AUXMAN.pdf",
+      "version": "16790.1G",
+      "date": "",
+      "type": "PDF",
+      "featured": false,
+      "flags": [
+        "fragile"
+      ],
+      "note": "An automated request received HTTP 403, which often means the server blocked the script. Confirm the PDF opens in a browser.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "e-sign",
+      "title": "5200.5 - ELECTRONIC SIGNATURES",
+      "categories": [
+        "policy"
+      ],
+      "url": "https://drive.google.com/file/d/1b6yQhCLvfoO_Xk6I9BQHRg0hpsuVgN_x/view?usp=drive_link",
+      "version": "5200.5",
+      "date": "",
+      "type": "PDF",
+      "featured": false,
+      "flags": [],
+      "note": "Drive file title: 5200.5 - ELECTRONIC SIGNATURES AND MANAGEMENT OF ELECTRONICALLY SIGNED RECORDS.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "uniform",
+      "title": "AuxAir Uniform Information",
+      "categories": [
+        "policy"
+      ],
+      "url": "https://wow.uscgaux.info/content.php?unit=R-DEPT&category=air-documents",
+      "version": "",
+      "date": "",
+      "type": "Web page",
+      "featured": false,
+      "flags": [
+        "generic-wow"
+      ],
+      "note": "On the previous site this label opened the shared WOW air-documents category page, the same page as the other rows badged Category page, not a separate file.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "flares",
+      "title": "AuxAir Policy Letter for Flares and PPE",
+      "categories": [
+        "policy"
+      ],
+      "url": "https://wow.uscgaux.info/content.php?unit=R-DEPT&category=air-documents",
+      "version": "",
+      "date": "",
+      "type": "Web page",
+      "featured": false,
+      "flags": [
+        "generic-wow"
+      ],
+      "note": "On the previous site this label opened the shared WOW air-documents category page, the same page as the other rows badged Category page, not a separate file.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "service-award-pdf",
+      "title": "Auxiliary Annual Operations Service Award - 2022 Changes",
+      "categories": [
+        "help",
+        "policy"
+      ],
+      "url": "https://wow.uscgaux.info/Uploads_wowII/BX-GROUP/031_22_CHIEF_DIRECTOR_FINAL_ACTION_ON_NATIONAL_BOARD_RECOMMENDATIONS_AT_NACON_2022.pdf",
+      "version": "",
+      "date": "2022",
+      "type": "PDF",
+      "featured": false,
+      "flags": [],
+      "note": "PDF cited by the previous FAQ for the 2022 change to the Operations Service Award.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "how-to-video",
+      "title": "AuxAir Website - How To Video (20SEP23)",
+      "categories": [
+        "help"
+      ],
+      "url": "https://www.loom.com/share/9a6b5c25bf8e4d648649ddebddee1d3c?sid=4f7ab708-1d05-4ea5-af37-83a8a3d04506",
+      "version": "",
+      "date": "2023-09-20",
+      "type": "Video",
+      "featured": false,
+      "flags": [
+        "needs-update"
+      ],
+      "note": "Recorded 20 Sep 2023 about editing the previous Google Site. It does not describe this website.",
+      "embed": "",
+      "legacyUrl": ""
+    },
+    {
+      "id": "wikipedia-equipment",
+      "title": "List of equipment of the United States Coast Guard",
+      "categories": [
+        "help"
+      ],
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_United_States_Coast_Guard",
+      "version": "",
+      "date": "",
+      "type": "Web page",
+      "featured": false,
+      "flags": [],
+      "note": "The previous FAQ section with this heading contained only this link.",
+      "embed": "",
+      "legacyUrl": ""
+    }
+  ]
+}
